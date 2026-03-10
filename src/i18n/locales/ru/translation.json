@@ -1,0 +1,52 @@
+{
+  "common": {
+    "back": "Назад",
+    "next": "Далее",
+    "mutationError": "Упс! Что-то пошло не так",
+    "retry": "Попробовать снова"
+  },
+  "step1": {
+    "title": "Личные данные",
+    "phone": "Телефон",
+    "firstName": "Имя",
+    "lastName": "Фамилия",
+    "gender": "Пол",
+    "genderMale": "Мужской",
+    "genderFemale": "Женский"
+  },
+  "step2": {
+    "title": "Адрес и место работы",
+    "workplace": "Место работы",
+    "workplacePlaceholder": "Выберите место работы",
+    "address": "Адрес проживания",
+    "addressPlaceholder": "Введите ваш адрес",
+    "loadingWorkplaces": "Загрузка мест работы…",
+    "errorLoadingWorkplaces": "Не удалось загрузить. Попробуйте снова."
+  },
+  "step3": {
+    "title": "Параметры займа",
+    "amount": "Сумма займа",
+    "amountValue": "{{value}}",
+    "term": "Срок займа",
+    "termValue": "{{value}} дней",
+    "apply": "Подать заявку",
+    "applying": "Отправка…"
+  },
+  "modal": {
+    "congratulations": "Поздравляем, {{lastName}} {{firstName}}.",
+    "approved": "Вам одобрен займ на сумму <strong>{{amount}}</strong> на <strong>{{term}}</strong> дней.",
+    "close": "Закрыть"
+  },
+  "errors": {
+    "required": "Поле обязательно для заполнения",
+    "invalidPhone": "Неверный формат. Используйте: 0XXX XXX XXX"
+  },
+  "errorBoundary": {
+    "title": "Что-то пошло не так.",
+    "description": "Произошла непредвиденная ошибка. Пожалуйста, попробуйте снова.",
+    "retry": "Попробовать снова"
+  },
+  "stepper": {
+    "step": "Шаг {{current}} из {{total}}"
+  }
+}

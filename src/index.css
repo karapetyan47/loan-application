@@ -1,0 +1,78 @@
+@import 'tailwindcss';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+
+  /* Brand colours */
+  --color-primary: oklch(67% 0.072 127);
+  --color-primary-foreground: oklch(15% 0.02 127);
+
+  --color-background: oklch(99% 0 0);
+  --color-foreground: oklch(15% 0.02 264);
+
+  --color-card: oklch(100% 0 0);
+  --color-card-foreground: oklch(15% 0.02 264);
+
+  --color-muted: oklch(96% 0.005 264);
+  --color-muted-foreground: oklch(50% 0.02 264);
+
+  --color-border: oklch(90% 0.005 264);
+  --color-input: oklch(90% 0.005 264);
+  --color-ring: oklch(67% 0.072 127);
+
+  --color-destructive: oklch(60% 0.22 25);
+  --color-destructive-foreground: oklch(98% 0 0);
+
+  --radius: 0.625rem;
+}
+
+/* Dark mode overrides */
+.dark {
+  --color-background: oklch(12% 0.02 264);
+  --color-foreground: oklch(95% 0.005 264);
+
+  --color-card: oklch(16% 0.02 264);
+  --color-card-foreground: oklch(95% 0.005 264);
+
+  --color-muted: oklch(20% 0.02 264);
+  --color-muted-foreground: oklch(65% 0.02 264);
+
+  --color-border: oklch(25% 0.02 264);
+  --color-input: oklch(25% 0.02 264);
+}
+
+/* Base resets */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-family: var(--font-sans);
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: var(--color-background);
+}
+
+/* Smooth transition for theme switching */
+*,
+*::before,
+*::after {
+  transition-property: background-color, border-color, color;
+  transition-duration: 0.2s;
+  transition-timing-function: ease;
+}
+
+/* Link Google Fonts */
+/* @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap'); */

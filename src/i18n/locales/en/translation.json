@@ -1,0 +1,52 @@
+{
+  "common": {
+    "back": "Back",
+    "next": "Next",
+    "mutationError": "Oops! Something went wrong",
+    "retry": "Retry"
+  },
+  "step1": {
+    "title": "Personal Data",
+    "phone": "Phone",
+    "firstName": "First Name",
+    "lastName": "Last Name",
+    "gender": "Gender",
+    "genderMale": "Male",
+    "genderFemale": "Female"
+  },
+  "step2": {
+    "title": "Address & Employment",
+    "workplace": "Workplace",
+    "workplacePlaceholder": "Select workplace",
+    "address": "Residential Address",
+    "addressPlaceholder": "Enter your address",
+    "loadingWorkplaces": "Loading workplaces…",
+    "errorLoadingWorkplaces": "Failed to load workplaces. Try again."
+  },
+  "step3": {
+    "title": "Loan Parameters",
+    "amount": "Loan Amount",
+    "amountValue": "{{value}}",
+    "term": "Loan Term",
+    "termValue": "{{value}} days",
+    "apply": "Apply",
+    "applying": "Applying…"
+  },
+  "modal": {
+    "congratulations": "Congratulations, {{lastName}} {{firstName}}.",
+    "approved": "You have been approved for <strong>{{amount}}</strong> for <strong>{{term}}</strong> days.",
+    "close": "Close"
+  },
+  "errors": {
+    "required": "This field is required",
+    "invalidPhone": "Invalid format. Use: 0XXX XXX XXX"
+  },
+  "errorBoundary": {
+    "title": "Something went wrong.",
+    "description": "An unexpected error occurred. Please try again.",
+    "retry": "Try again"
+  },
+  "stepper": {
+    "step": "Step {{current}} of {{total}}"
+  }
+}
